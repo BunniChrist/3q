@@ -20,6 +20,8 @@ Perform these steps in order:
 
 3. **Update workinprogress.md** — If it exists in the current project, refresh it to reflect current state.
 
-4. **Untracked files check** — Run `git status --short` and warn if there are uncommitted changes that should be saved.
+4. **Update the VPS toolbox** — If this session installed a tool on the VPS, or discovered a non-obvious way to use an already installed tool (command, gotcha), add or update ONE line in `/root/VPS_TOOLS.md` (re-read it first, targeted `Edit`, never rewrite it whole). Keep it short: tool name — what it does — key gotcha. Project-specific details stay in the project memory. Then commit it: `git -C /root commit /root/VPS_TOOLS.md -m "VPS_TOOLS: <tool>"`. Skip this step if nothing changed.
 
-5. **Final message** — End with a short encouragement in French and remind of the next priority.
+5. **Untracked files check** — Run `git status --short` and warn if there are uncommitted changes that should be saved.
+
+6. **Final message** — End with a short encouragement in French and remind of the next priority.
